@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Manicall: AI phone receptionist for nail salons</title>
+  <meta name="description" content="Manicall is a demo AI phone receptionist that books, reschedules and cancels nail salon appointments and texts confirmations.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <h1>Manicall</h1>
+    <p class="lead">An AI phone receptionist for small nail salons. It answers calls, books, reschedules and cancels appointments, and texts the details to the caller.</p>
+    <p class="note">Manicall is a demo project run by Dinh Vu Ngoc Triet for the Twilio Voice AI Hackathon. The salon in the demo, &ldquo;Lily Nails and Spa&rdquo;, is fictional. No real appointments are made and nothing is sold.</p>
+    <nav aria-label="On this page">
+      <a href="#texts">Text messages</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#terms">Terms</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <h2>How it works</h2>
+    <ol>
+      <li>A person calls the demo number. The assistant says that it is an AI and that the call is recorded.</li>
+      <li>They ask to book, change or cancel an appointment, or to join the waitlist.</li>
+      <li>The assistant reads the details back, saves them, and sends a text about that appointment.</li>
+      <li>If a waitlisted time opens up, the assistant calls the person to offer it.</li>
+    </ol>
+
+    <h2 id="texts">Text messages</h2>
+    <p>Texts are only about the person&rsquo;s own appointment or waitlist request: confirmations, changes, cancellations, waitlist updates and reminders. There are no marketing texts.</p>
+    <p><strong>How people opt in</strong></p>
+    <ul>
+      <li><strong>By phone:</strong> the person calls us and asks for an appointment. Before booking or joining the waitlist, the assistant asks, &ldquo;Can we text you confirmations and reminders at the number you&rsquo;re calling from? Message and data rates may apply, and you can reply STOP anytime.&rdquo; The caller must say yes. If they say no, the assistant does not make the booking and offers a callback instead.</li>
+      <li><strong>On the demo web page:</strong> the person enters their own number and must tick a consent box before joining the waitlist. The box is not ticked in advance.</li>
+    </ul>
+    <div class="form" role="img" aria-label="Preview of the demo page opt-in form">
+      <p class="muted">Preview of the demo page form (not active here)</p>
+      <p><span class="field">Mobile phone: +14085551234</span></p>
+      <p>&#9744; This is my number. I agree to get automated, recorded calls and texts from the Manicall demo salon about my waitlist request and appointment. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help.</p>
+    </div>
+    <p><strong>Sample texts</strong></p>
+    <p class="sms">Lily Nails and Spa: Booked: Gel manicure with Tina, Tue Jan 12 at 3:30 PM. Ref A7K2Q. Reply X to cancel. Reply STOP to opt out.</p>
+    <p class="sms">Lily Nails and Spa: Reminder: Gel manicure with Tina, Tue Jan 12 at 3:30 PM. Reply C to confirm or X to cancel.</p>
+    <ul>
+      <li>Reply <strong>STOP</strong> at any time to stop all texts. Reply <strong>HELP</strong> for help, or email us.</li>
+      <li>Message frequency varies with your appointments. Message and data rates may apply.</li>
+      <li>Agreeing to texts is not a condition of any purchase.</li>
+    </ul>
+
+    <h2 id="privacy">Privacy</h2>
+    <ul>
+      <li><strong>What we collect:</strong> phone number, name, appointment details, call recordings and transcripts, and texts sent to or from the demo number.</li>
+      <li><strong>Why:</strong> to run the demo, send the texts described above, and fix problems.</li>
+      <li><strong>Who handles it:</strong> the services that run the demo, such as Twilio for calls and texts, an AI model provider for the conversation, and Google Sheets for appointments. The people running and judging the demo may see demo records.</li>
+      <li><strong>What we don&rsquo;t do:</strong> we don&rsquo;t sell personal information. Mobile numbers and text consent are not shared with third parties for their marketing.</li>
+      <li><strong>Deletion:</strong> email us at the address below with the phone number you used, and we will delete your data.</li>
+    </ul>
+
+    <h2 id="terms">Terms</h2>
+    <ul>
+      <li>The demo is free, for adults, and provided as is. It may be changed or switched off at any time.</li>
+      <li>Only enter a phone number that belongs to you.</li>
+      <li>Do not share sensitive information, such as payment or health details, on a call. The demo is not for emergencies.</li>
+      <li>Mobile carriers are not liable for delayed or undelivered messages.</li>
+    </ul>
+
+    <h2 id="contact">Contact</h2>
+    <p>Dinh Vu Ngoc Triet<br><a href="mailto:tristan.dinh@protonmail.com">tristan.dinh@protonmail.com</a></p>
+  </main>
+  <footer>Manicall is a hackathon demo project. Last updated December 27, 2026.</footer>
+</body>
+</html>

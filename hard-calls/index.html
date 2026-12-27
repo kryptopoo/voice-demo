@@ -1,0 +1,72 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hard Calls: practice difficult phone calls</title>
+  <meta name="description" content="Hard Calls is a demo that lets you practice difficult phone calls with AI characters and texts you your score and report.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+  <main>
+    <h1>Hard Calls</h1>
+    <p class="lead">Practice difficult phone calls with AI characters. Pick a character, take the call, and get a score with suggestions for next time.</p>
+    <p class="note">Hard Calls is a demo project run by Dinh Vu Ngoc Triet for the Twilio Voice AI Hackathon, and it is still being built. All characters and businesses in it are fictional. Nothing is sold.</p>
+    <nav aria-label="On this page">
+      <a href="#texts">Text messages</a>
+      <a href="#privacy">Privacy</a>
+      <a href="#terms">Terms</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <h2>How it works</h2>
+    <ol>
+      <li>You enter your phone number on the website and confirm it with a 6-digit code sent by text.</li>
+      <li>You choose a character, such as an upset customer, a landlord or a job interviewer, and ask for a call.</li>
+      <li>Your phone rings. A short message says that this is practice with an AI character and that the call is recorded.</li>
+      <li>After the call, you get one text with your score and a link to your report.</li>
+    </ol>
+    <p>Apart from the code itself, we never call or text a number until its owner has confirmed it. Practice calls are only made when you ask for one.</p>
+
+    <h2 id="texts">Text messages</h2>
+    <p>There are two kinds of text: the code that confirms your number, and one result text after each practice call you request. There are no marketing texts.</p>
+    <p><strong>How people opt in</strong></p>
+    <p>On the website, you enter your own number and must tick a consent box before a code is sent. The box is not ticked in advance.</p>
+    <div class="form" role="img" aria-label="Preview of the sign-up form">
+      <p class="muted">Preview of the sign-up form (not active here)</p>
+      <p><span class="field">Mobile phone: +14085551234</span></p>
+      <p>&#9744; This is my number. I agree to receive the automated, recorded practice calls I request, and texts from Hard Calls with my verification code and call results. Message frequency varies. Message and data rates may apply. Reply STOP to opt out, HELP for help.</p>
+    </div>
+    <p><strong>Sample text</strong></p>
+    <p class="sms">Hard Calls: You took Dana from 20 to 81 in 4:12. Score 7.6/10. Biggest dip at 1:05 (you interrupted). Report: https://example.com/r/abc123 Reply STOP to opt out.</p>
+    <ul>
+      <li>Reply <strong>STOP</strong> at any time to stop result texts. Reply <strong>HELP</strong> for help, or email us.</li>
+      <li>Message frequency varies with how many calls you request. Message and data rates may apply.</li>
+      <li>Agreeing to texts is not a condition of any purchase.</li>
+    </ul>
+
+    <h2 id="privacy">Privacy</h2>
+    <ul>
+      <li><strong>What we collect:</strong> phone number, first name if you say it, call recordings and transcripts, scores, and a short summary of each call so a character can remember you.</li>
+      <li><strong>Why:</strong> to run practice calls, create your report, send the texts described above, and fix problems.</li>
+      <li><strong>Who handles it:</strong> the services that run the demo, such as Twilio for calls and texts, an AI model provider for the characters and scoring, and hosting and database providers.</li>
+      <li><strong>Report links:</strong> anyone who has your report link can open the report until the link expires, so share it with care.</li>
+      <li><strong>What we don&rsquo;t do:</strong> we don&rsquo;t sell personal information. Mobile numbers and text consent are not shared with third parties for their marketing.</li>
+      <li><strong>Deletion:</strong> email us at the address below with the phone number you used, and we will delete your data.</li>
+    </ul>
+
+    <h2 id="terms">Terms</h2>
+    <ul>
+      <li>The demo is free, for adults, and provided as is. It may be changed or switched off at any time.</li>
+      <li>Only enter a phone number that belongs to you.</li>
+      <li>Hard Calls is for practice. It is not therapy, legal advice or job advice, and it is not for emergencies. You can hang up at any time.</li>
+      <li>Do not share sensitive information, such as payment or health details, on a call.</li>
+      <li>Mobile carriers are not liable for delayed or undelivered messages.</li>
+    </ul>
+
+    <h2 id="contact">Contact</h2>
+    <p>Dinh Vu Ngoc Triet<br><a href="mailto:tristan.dinh@protonmail.com">tristan.dinh@protonmail.com</a></p>
+  </main>
+  <footer>Hard Calls is a hackathon demo project. Last updated December 27, 2026.</footer>
+</body>
+</html>
